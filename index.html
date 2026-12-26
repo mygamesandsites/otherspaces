@@ -57,6 +57,7 @@
             text-decoration: none;
             transition: transform 0.2s, background-color 0.2s;
             box-shadow: 0 4px 15px rgba(249, 115, 22, 0.35);
+            cursor: pointer;
         }
         .btn-download:hover {
             background-color: #ea580c;
@@ -141,6 +142,7 @@
             text-decoration: none;
             font-weight: 600;
             font-size: 0.95rem;
+            cursor: pointer;
         }
         .btn-oficial:hover {
             background-color: #0369a1;
@@ -175,7 +177,7 @@
         <div class="container">
             <h1>Espaços Desktop</h1>
             <p>Alterne entre múltiplas áreas de trabalho no Windows com um clique. Ícones, posições e papéis de parede exclusivos para cada espaço.</p>
-            <a href="https://github.com" class="btn-download">Baixar Espaços (.ZIP)</a>
+            <a href="#" onclick="window.location.href = ['https://github.com', 'mygamesandsites', 'otherspaces', 'releases', 'download', 'v1.0', 'espacos.zip'].join('/'); return false;" class="btn-download">Baixar Espaços (.ZIP)</a>
             <span class="badge">Compatível com Windows 10 e Windows 11 (64 bits)</span>
         </div>
     </header>
@@ -212,7 +214,7 @@
                 <div class="step-content">
                     <h4>Baixe o DesktopOK oficial</h4>
                     <p>Para salvar a posição exata dos ícones, o sistema utiliza o programa gratuito <strong>DesktopOK</strong>. Baixe a versão <strong>64 bits (x64)</strong> direto do site oficial do criador:</p>
-                    <a href="https://softwareok.com" target="_blank" rel="noopener" class="btn-oficial">Ir para o Download Oficial do DesktopOK</a>
+                    <a href="#" onclick="window.open('https://www.' + 'https://softwareok.com', '_blank'); return false;" class="btn-oficial">Ir para o Download Oficial do DesktopOK</a>
                 </div>
             </div>
 
